@@ -29,3 +29,25 @@ details[open] summary{margin-bottom:6px}
 .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:600}
 footer{color:var(--muted);font-size:14px;padding-top:24px;padding-bottom:40px;margin-top:40px;border-top:1px solid var(--line)}
 footer a{color:var(--muted)}
+/* landing */
+.landing{max-width:1040px}
+.hero{text-align:center;padding:24px 0 8px;max-width:640px;margin:0 auto}
+.appicon{width:96px;height:96px;border-radius:22px;display:block;margin:8px auto 18px;box-shadow:0 6px 24px rgba(22,23,46,.18)}
+.hero h1{font-size:clamp(32px,7vw,52px);line-height:1.08;letter-spacing:-.02em;margin:0 0 14px}
+.hero .lede{font-size:18px;max-width:34em;margin:0 auto 20px}
+.cta{margin:0 0 8px}
+.btn.is-soon{background:var(--card);color:var(--fg);border:1px solid var(--line);cursor:default}
+.hero .btn,.closing .btn{padding:13px 22px;font-size:16px;border-radius:12px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 16px 12px;margin:0 -16px;-webkit-overflow-scrolling:touch}
+.shots figure{flex:0 0 62%;max-width:260px;margin:0;scroll-snap-align:center;text-align:center}
+.shots img{width:100%;height:auto;display:block;border-radius:22px;border:1px solid var(--line);background:var(--card)}
+.shots figcaption{color:var(--muted);font-size:14px;margin-top:10px}
+@media (min-width:860px){.shots{overflow:visible;justify-content:center;margin:0;padding:36px 0 12px}.shots figure{flex:1 1 0}}
+.features{display:grid;grid-template-columns:1fr;gap:14px;margin:28px 0}
+@media (min-width:700px){.features{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.features{grid-template-columns:repeat(3,1fr)}}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.feature h2{font-size:18px;margin:0 0 6px;padding:0;border:0}
+.feature p{margin:0;color:var(--muted);font-size:15.5px}
+.closing{text-align:center;padding:12px 0 8px}
+body.wide header,body.wide footer{max-width:1040px}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024" role="img" aria-label="BobWork" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0" y="0" width="512" height="512" fill="#16172E"></rect>
+<g transform="translate(96 96) scale(13.333)">
+<defs><linearGradient id="g-bobwork" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F54FF" stop-opacity=".85"></stop><stop offset=".62" stop-color="#2F54FF" stop-opacity="0"></stop></linearGradient></defs>
+<g fill="none" stroke="#EEF0F8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7.5 14a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0-11 0z" fill="url(#g-bobwork)"></path>
+<path d="M7.5 4.2V14"></path>
+<path d="M16.3 5.4a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0z" fill="#2F54FF" stroke="none"></path>
+</g></g>
+</svg>
