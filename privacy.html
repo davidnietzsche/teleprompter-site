@@ -20,10 +20,10 @@
 </header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 7 November 2026 · Applies to Teleprompter by BobWork for iPhone, version 1.0</p>
+<p class="meta">Effective date: 1 December 2026 · Applies to Teleprompter by BobWork for iPhone, version 1.1 and later</p>
 
 <div class="card">
-<p><strong>In short:</strong> Teleprompter collects no data. It is free, with no ads, no in-app purchases, no tracking, no account, no sign-in, no BobWork server and no analytics. Your scripts, recordings and settings stay on your phone.</p>
+<p><strong>In short:</strong> Teleprompter is free, with no ads, no in-app purchases, no tracking, no account, no sign-in and no analytics. Your scripts, recordings and settings stay on your phone. The one exception is <strong>Connect Claude</strong>, which is off until you turn it on: then the scripts Claude sends you are kept on BobWork's server under a random key for your phone, with no name or email (section 3). Your recordings never leave your phone through it.</p>
 </div>
 
 <h2>1. Who we are</h2>
@@ -38,11 +38,23 @@
   <li><strong>Settings</strong> (such as speed, font size and colours) stay on your phone.</li>
 </ul>
 
-<h2>3. No ads, no purchases, no tracking</h2>
-<p>Version 1.0 shows no ads, sells nothing and does not track you: it does not use the advertising identifier and does not ask for tracking permission. No third-party analytics or advertising service is started by the app.</p>
+<h2>3. Connect Claude (optional, off by default)</h2>
+<p>Settings &gt; Connect Claude lets Claude (Anthropic's AI assistant, used on your computer) send scripts to your phone and move them between stages such as Ready to film and Filmed. Nothing is sent to BobWork until you tap <strong>Connect</strong>. When you do:</p>
+<ul>
+  <li>The app asks BobWork's server (tp-api.bobwork.ai) for a <strong>random key for this phone</strong>. There is no name, email, phone number or account. The server keeps only a hash of the key.</li>
+  <li>The server stores the <strong>scripts Claude sends</strong> (title, text, notes) and the <strong>stage</strong> you or Claude move them to. This is what Claude and your phone share.</li>
+  <li>When you save or share a take of a script from the Board, the app tells the server to move that script to Filmed. The <strong>recording itself never leaves your phone</strong> through this feature.</li>
+  <li>Scripts you write on the phone stay on the phone unless you opened them from the Board.</li>
+  <li><strong>Disconnect and delete</strong> (Settings &gt; Connect Claude) removes this phone's key and every script Claude sent from the server, at once.</li>
+  <li>This data is used only to show your board to you and to Claude. It is not sold, shared, used for ads or used to train any model. It is transmitted over HTTPS.</li>
+</ul>
+<p>Claude itself is provided by Anthropic under <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>; what you type to Claude on your computer is between you and Anthropic.</p>
+
+<h2>4. No ads, no purchases, no tracking</h2>
+<p>The app shows no ads, sells nothing and does not track you: it does not use the advertising identifier and does not ask for tracking permission. No third-party analytics or advertising service is started by the app.</p>
 <p>A later version may add an optional ad-supported tier and a one-time purchase that removes ads. If it does, this policy will be updated before that version is released, describing exactly what the ad provider collects and how you can control it.</p>
 
-<h2>4. Permissions the app asks for</h2>
+<h2>5. Permissions the app asks for</h2>
 <div class="tablewrap">
 <table>
   <thead><tr><th>Permission</th><th>Why</th></tr></thead>
@@ -56,22 +68,22 @@
 </div>
 <p>You can change any of these in iOS Settings &gt; Teleprompter.</p>
 
-<h2>5. Children</h2>
-<p>The app is not directed at children under 13, and we do not knowingly collect personal information from anyone, including children. Because BobWork collects no personal data at all, we hold none to delete.</p>
+<h2>6. Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect personal information from anyone, including children. If you use Connect Claude, the only data BobWork holds is the scripts Claude sent and the random phone key; Disconnect and delete removes them.</p>
 
-<h2>6. Data retention</h2>
+<h2>7. Data retention</h2>
 <ul>
-  <li><strong>BobWork:</strong> we retain nothing, because we collect nothing. There is no BobWork server.</li>
+  <li><strong>BobWork:</strong> without Connect Claude we retain nothing. With it, we keep the scripts Claude sent and the phone key until you tap Disconnect and delete, or until you ask us by email to delete them.</li>
   <li><strong>On your phone:</strong> scripts and settings stay until you delete them or delete the app. An unsaved recording is never deleted automatically; the app offers to recover it. A recording you have saved to Photos or shared is removed from the app's folder automatically one day later (the copy in Photos or wherever you shared it is not affected). Deleting the app removes everything it stored.</li>
 </ul>
 
-<h2>7. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR, UK GDPR or US state privacy laws), you may have the right to access, correct, delete or port your personal data, to object to or restrict processing, and to complain to your local data protection authority. Because BobWork does not collect or hold any personal data about you, there is nothing we can access or delete on our side; everything the app stores is on your phone and under your control. We do not sell your personal information. If you have any request or question, email us and we will help.</p>
+<h2>8. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR, UK GDPR or US state privacy laws), you may have the right to access, correct, delete or port your personal data, to object to or restrict processing, and to complain to your local data protection authority. Unless you use Connect Claude, BobWork holds no data about you; everything the app stores is on your phone and under your control. If you use Connect Claude, Disconnect and delete removes what the server holds, and you can also email us with your phone id (shown in Settings &gt; Connect Claude). We do not sell your personal information. If you have any request or question, email us and we will help.</p>
 
-<h2>8. Changes to this policy</h2>
+<h2>9. Changes to this policy</h2>
 <p>If we change this policy, we will publish the new version at this address with a new effective date.</p>
 
-<h2>9. Contact</h2>
+<h2>10. Contact</h2>
 <p>BobOffice, LLC<br>Email: <a href="mailto:info@bobwork.ai">info@bobwork.ai</a></p>
 </main>
 <footer>

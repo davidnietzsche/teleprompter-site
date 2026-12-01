@@ -1,6 +1,6 @@
 // The ONE switch for the App Store button on every page.
-// Teleprompter is in App Review: keep false until it is live, then set true (the URL is the real App Store ID).
-const APP_STORE_LIVE = false;
+// Teleprompter 1.0 is live on the App Store (1 Dec 2026).
+const APP_STORE_LIVE = true;
 const APP_STORE_URL = 'https://apps.apple.com/app/id6831030152';
 if (APP_STORE_LIVE) {
   document.querySelectorAll('[data-appstore]').forEach(function (el) {
