@@ -20,7 +20,7 @@
 </header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 1 December 2026 · Applies to Teleprompter by BobWork for iPhone, version 1.1 and later</p>
+<p class="meta">Effective date: 1 December 2026 · Applies to Teleprompter by BobWork for iPhone and Android</p>
 
 <div class="card">
 <p><strong>In short:</strong> Teleprompter is free, with no ads, no in-app purchases, no tracking, no account, no sign-in and no analytics. Your scripts, recordings and settings stay on your phone. The one exception is <strong>Connect Claude</strong>, which is off until you turn it on: then the scripts Claude sends you are kept on BobWork's server under a random key for your phone, with no name or email (section 3). Your recordings never leave your phone through it.</p>
@@ -33,9 +33,10 @@
 <p>We do not collect, receive or store any of the following. It stays on your device:</p>
 <ul>
   <li><strong>Scripts</strong> you write or paste are stored only in the app's storage on your phone. They are not uploaded anywhere.</li>
-  <li><strong>Recordings</strong> (video and audio from the camera and microphone) are written only to your phone, in the app's folder (visible in the Files app under On My iPhone &gt; Teleprompter). They are excluded from iCloud backup. A recording leaves the phone only when you choose <strong>Save to Photos</strong> (your Photos library on the same phone) or <strong>Share</strong> (the system share sheet, to the destination you pick).</li>
-  <li><strong>Voice follow</strong> listens to the microphone so the script scrolls as you speak. Speech is recognised by Apple's speech recogniser on your iPhone, on the device where your phone supports it for the chosen language. Where it does not, Apple may process the audio to return the words, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Neither the audio nor the words are sent to BobWork, and the app does not store them.</li>
+  <li><strong>Recordings</strong> (video and audio from the camera and microphone) are written only to your phone, in the app's folder (on iPhone, visible in the Files app under On My iPhone &gt; Teleprompter). They are excluded from iCloud backup and from Android cloud backup. A recording leaves the phone only when you choose <strong>Save to Photos</strong> (the photo library or gallery on the same phone) or <strong>Share</strong> (the system share sheet, to the destination you pick).</li>
+  <li><strong>Voice follow</strong> listens to the microphone so the script scrolls as you speak. On iPhone, speech is recognised by Apple's speech recogniser, on the device where your phone supports it for the chosen language. Where it does not, Apple may process the audio to return the words, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. On Android, speech is recognised by the speech service set on your phone (often <a href="https://policies.google.com/privacy">Google's</a>), which may process the audio on its servers under its own privacy policy. Neither the audio nor the words are sent to BobWork, and the app does not store them.</li>
   <li><strong>Settings</strong> (such as speed, font size and colours) stay on your phone.</li>
+  <li><strong>Your phone's own backup:</strong> if you use iCloud or Google backup, it may include your scripts and settings, under your Apple or Google account. BobWork cannot see it. On Android, the Connect Claude key is left out of cloud backup.</li>
 </ul>
 
 <h2>3. Connect Claude (optional, off by default)</h2>
@@ -47,6 +48,7 @@
   <li>Scripts you write on the phone stay on the phone unless you opened them from the Board.</li>
   <li><strong>Disconnect and delete</strong> (Settings &gt; Connect Claude) removes this phone's key and every script Claude sent from the server, at once.</li>
   <li>This data is used only to show your board to you and to Claude. It is not sold, shared, used for ads or used to train any model. It is transmitted over HTTPS.</li>
+  <li>To stop abuse, the server uses your network (IP) address to limit how many phones connect from one network. It is held in memory only, not saved with your scripts or key. Traffic passes through Cloudflare, our network provider.</li>
 </ul>
 <p>Claude itself is provided by Anthropic under <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>; what you type to Claude on your computer is between you and Anthropic.</p>
 
@@ -66,7 +68,7 @@
   </tbody>
 </table>
 </div>
-<p>You can change any of these in iOS Settings &gt; Teleprompter.</p>
+<p>Android asks for the microphone (also used for voice follow), the camera and, on Android 9 and older, storage to save to the gallery. You can change permissions in your phone's settings for Teleprompter.</p>
 
 <h2>6. Children</h2>
 <p>The app is not directed at children under 13, and we do not knowingly collect personal information from anyone, including children. If you use Connect Claude, the only data BobWork holds is the scripts Claude sent and the random phone key; Disconnect and delete removes them.</p>
